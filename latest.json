@@ -1,29 +1,29 @@
 {
- "version": "0.93",
- "date": "2026-11-28",
+ "version": "0.94",
+ "date": "2026-11-29",
  "builds": {
   "windows": {
-   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.93/ManiacEngine-0.93-windows-x64.zip",
-   "size": 71919385,
-   "sha256": "a2162cd4bd75447d737c5026ddbad0c4d9b07bc71078e65021f733464aff09dd",
+   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.94/ManiacEngine-0.94-windows-x64.zip",
+   "size": 78000515,
+   "sha256": "795473477264f25c70148d9e1a1dd46946e73cbffbde894f2aa39b56ef48f1ae",
    "exe": "ManiacEngine.exe"
   },
   "linux": {
-   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.93/ManiacEngine-0.93-linux-x86_64.tar.gz",
-   "size": 102117022,
-   "sha256": "260e42a581ea6ab0df64db14dafb8272be9e9ba59d98e8bfa1a72f75657426f3",
+   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.94/ManiacEngine-0.94-linux-x86_64.tar.gz",
+   "size": 93686339,
+   "sha256": "c3fd2ab3641f57534a70bab01ec7cb9b3ab1a7bdd87d6eb0ef91edbd99df0b33",
    "exe": "ManiacEngine"
   },
   "maniacos": {
-   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.93/ManiacEngine-0.93.mapp",
-   "size": 100695933,
-   "sha256": "7f4c9faa64cc32e3b1031f44fea97868db0758fd194470dccb9a00267a5614ed",
+   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.94/ManiacEngine-0.94.mapp",
+   "size": 92529774,
+   "sha256": "8eba1e4b23206755715f25da5106516e5a2989e85ddcad82e8cc99098b494d89",
    "exe": "ManiacEngine.mapp"
   },
   "macos": {
-   "url": "https://store.maniaclab.app/apps/ManiacEngine-0.93-macos.zip",
-   "size": 68788973,
-   "sha256": "4e6ffceea017d6f90b02c92a3612687bee558945c2b8dc2bbed0a1a305ffc31d",
+   "url": "https://store.maniaclab.app/apps/ManiacEngine-0.94-macos.zip",
+   "size": 73208727,
+   "sha256": "e6217ade778127c405f5fe3a3e0be7679e7585011a50157804f90dbd914fdcf1",
    "exe": "Maniac Engine.app"
   }
  }

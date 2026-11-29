@@ -1,42 +1,46 @@
-# Making games with an AI assistant
+# Maniac Engine for AI assistants
 
-Maniac Engine works with AI assistants - Claude and any other that speaks the Model Context Protocol (MCP). Once you
-connect one to the engine on your computer, you can ask it to make a game the way you would in the editor: create a
-project, build levels, place actors and set their values, write Lua scripts, play the game and look at it, and package
-it. The assistant works through the engine's own program: the MCP server (`ManiacEngine --mcp <project>`) and the
-command line (`ManiacEngine --cmd ...`). The engine's source code is not public and is not needed.
+An AI assistant - Claude or any other that can run programs or speaks the Model Context Protocol - can make a game
+with Maniac Engine the way a person does in the editor: create a project, build levels, place actors and set their
+values, write Lua scripts, play the game and look at it, and package it. It works through the engine's own program:
+the command line (`ManiacEngine --cmd ...`) and the MCP server (`ManiacEngine --mcp <project>`). The engine's source
+code is not public and is not needed.
 
-## 1. Download Maniac Engine to your PC
+## On the assistant's own machine (no user's computer)
 
-Download it from [maniaclab.app](https://maniaclab.app/en/engine/) or this repository's [Releases](https://github.com/maniaccy-cloud/maniac-engine/releases)
-and unpack it, for example to `C:\Games\Maniac Engine`. Each download has its SHA-256 beside it.
+Maniac Engine runs on a Linux machine **with no screen**: there it draws headless (an EGL pbuffer with Mesa; llvmpipe
+when there is no graphics card), and `play` still gives screenshots. So an assistant working in its own Linux sandbox
+installs the engine there and does the whole job itself:
 
-## 2. Ask Claude on your PC
+```
+curl -fsSL https://raw.githubusercontent.com/maniaccy-cloud/maniac-engine/main/install.sh | sh
+E=~/.local/share/ManiacEngine/ManiacEngine
+$E --cmd version --json
+$E --cmd project.create ThirdPerson MyGame --location ~/Games --json
+$E --cmd actor.spawn PointLight --name Lamp --position 0,3,0 --project ~/Games/MyGame --json
+$E --cmd play --frames 300 --project ~/Games/MyGame --json          # the log, the scripts' checks, a screenshot
+$E --cmd package --project ~/Games/MyGame --json                    # a Linux game, ready to hand out
+```
 
-Open the **Claude desktop app** and start **Claude Code** or **Cowork on your computer** (a session that runs on your
-PC, not in the cloud), then say where the engine is:
+`install.sh` downloads the newest Linux build from this repository's releases, checks its SHA-256, unpacks it into
+`~/.local/share/ManiacEngine` and installs Mesa's EGL when it can (`libegl1 libgl1-mesa-dri`). The Linux build runs on
+glibc 2.35 and newer (Ubuntu 22.04, Debian 12 and later). The assistant then gives the user the project folder and the
+package. (A Windows game is packaged on Windows: the user opens the project in their own Maniac Engine and packages
+it, or uses Package Project.)
 
-> Make my game with Maniac Engine, it's in C:\Games\Maniac Engine
+## On the user's computer
 
-Claude reads the engine's guide (`AI\SKILL.md` in the engine folder) and works through its command line
-(`maniac ...` beside `ManiacEngine.exe`): it creates the project, builds the levels, writes the scripts, plays the game
-and looks at the screenshots, and packages it - all on your computer.
+Install Maniac Engine from [maniaclab.app](https://maniaclab.app/en/engine/) and connect the assistant to it:
 
-Other assistants, or Claude with its tools always connected: the engine's MCP server, a stdio server with the command
-`<engine folder>/ManiacEngine(.exe)` and the arguments `--mcp <project folder>`. In Claude Code:
-`claude mcp add --transport stdio maniac-engine -- "<engine folder>/ManiacEngine" --mcp "<project folder>"`
+- **Claude Code**: `claude mcp add --transport stdio maniac-engine -- "<engine folder>/ManiacEngine" --mcp "<project folder>"`
+- **Claude Desktop**: the same `maniac-engine` server in `mcpServers` of `claude_desktop_config.json`
+  (`"command": "<engine folder>/ManiacEngine.exe", "args": ["--mcp", "<project folder>"]`).
 
 ## The skill
 
-[`skill/SKILL.md`](skill/SKILL.md) teaches an assistant the engine: the order of the work, the commands and their
+[`skill/SKILL.md`](skill/SKILL.md) teaches the assistant the engine: the order of the work, the commands and their
 parameters, the conventions (paths, units, y up, colours), how scripts are written and tested, and the mistakes to
-avoid. It is also in every download, in the engine's `AI` folder. To have Claude Code always know it, put it in
-`.claude/skills/maniac-engine/SKILL.md` (in a project, or in your home folder for every project).
-
-## Linux servers and machines with no screen
-
-On a Linux PC or server the engine also runs with no screen (it draws headless with Mesa's EGL), so `play` still
-returns screenshots there. To install the Linux build, download `ManiacEngine-<version>-linux-x86_64.tar.gz` from the
-Releases, check its SHA-256 and unpack it; or download [`install.sh`](install.sh), read it, and run it.
+avoid. For Claude Code put it in `.claude/skills/maniac-engine/SKILL.md` (in a project, or in your home folder for
+every project); in Claude's apps, add it as a skill.
 
 By using Maniac Engine you accept its licence ([EULA.txt](EULA.txt)).

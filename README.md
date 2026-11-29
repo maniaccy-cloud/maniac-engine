@@ -6,27 +6,29 @@ only to what a game earns above US$1,000,000 - see [EULA.txt](EULA.txt).
 
 This repository holds **the downloads only** (Releases). The source code of the engine is not public.
 
-## Download (0.93, 2026-11-28)
+## Download (0.94, 2026-11-29)
 
 | System | File | SHA-256 |
 | --- | --- | --- |
-| Windows 10 / 11 (64-bit) | [ManiacEngine-0.93-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.93/ManiacEngine-0.93-windows-x64.zip) (72 MB) | `a2162cd4bd75447d737c5026ddbad0c4d9b07bc71078e65021f733464aff09dd` |
-| Linux (x86-64) | [ManiacEngine-0.93-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.93/ManiacEngine-0.93-linux-x86_64.tar.gz) (102 MB) | `260e42a581ea6ab0df64db14dafb8272be9e9ba59d98e8bfa1a72f75657426f3` |
-| macOS 13.3+ (Apple Silicon) | [ManiacEngine-0.93-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.93-macos.zip) (69 MB) | `4e6ffceea017d6f90b02c92a3612687bee558945c2b8dc2bbed0a1a305ffc31d` |
-| Maniac OS (.mapp, signed) | [ManiacEngine-0.93.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.93/ManiacEngine-0.93.mapp) (101 MB) | `7f4c9faa64cc32e3b1031f44fea97868db0758fd194470dccb9a00267a5614ed` |
+| Windows 10 / 11 (64-bit) | [ManiacEngine-0.94-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.94/ManiacEngine-0.94-windows-x64.zip) (78 MB) | `795473477264f25c70148d9e1a1dd46946e73cbffbde894f2aa39b56ef48f1ae` |
+| Linux (x86-64) | [ManiacEngine-0.94-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.94/ManiacEngine-0.94-linux-x86_64.tar.gz) (94 MB) | `c3fd2ab3641f57534a70bab01ec7cb9b3ab1a7bdd87d6eb0ef91edbd99df0b33` |
+| macOS 13.3+ (Apple Silicon) | [ManiacEngine-0.94-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.94-macos.zip) (73 MB) | `e6217ade778127c405f5fe3a3e0be7679e7585011a50157804f90dbd914fdcf1` |
+| Maniac OS (.mapp, signed) | [ManiacEngine-0.94.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.94/ManiacEngine-0.94.mapp) (93 MB) | `8eba1e4b23206755715f25da5106516e5a2989e85ddcad82e8cc99098b494d89` |
 
 Unpack it anywhere and open `ManiacEngine` (`Maniac Engine.app` on a Mac: the first time, right-click > Open, as it is
 not signed by Apple). On Maniac OS, Maniac Engine is in the Maniac Store. The editor updates itself
 (Help > Check for Updates; Editor Preferences > Install Updates Automatically).
 
-## Making games with Claude on your PC
+## For AI assistants (Claude and others)
 
-Download Maniac Engine to your PC, open the Claude desktop app (Claude Code or Cowork on your computer) and ask:
-"Make my game with Maniac Engine, it's in C:\Games\Maniac Engine". Claude creates the project, builds the levels,
-writes the scripts, plays it and packages it, on your computer. See [AI.md](AI.md).
+Maniac Engine runs on a Linux machine with no screen: an assistant can make, play and package a game on its own
+machine, without the user's computer. See [AI.md](AI.md) - the steps, and the skill file to give the assistant.
 
 ## What is new
 
-- The whole editor viewport on Vulkan and DirectX 12: every view mode, Play and Simulate with the game's UI, Movie Render Queue
-- A vector as a table wherever three numbers are asked for: Building.can_place("Wall", {0, 0, 0}, ...)
-- Fixes: actor.fracture on the command line no longer crashes, actor:launch throws a swimmer across the water, Input.rebind_key warns in the log
+- Hardware ray tracing on Vulkan and DirectX 12 for Maniac RT (ray queries, DXR 1.1)
+- ML Deformer: a skinned mesh learns from its own clips the shape dual-quaternion skinning keeps, on every renderer
+- Niagara simulation stages: flocks and piles over a neighbour grid
+- Low and Medium get the sun's shadows; the shade at Low is no longer deep blue; sunset sea, moonlit night, clean clouds at Low
+- Fixes from four test games: characters turned by scripts keep walking, scripts see simulated keys and the pad, bots hold fire during the drop, no crash closing a crowd on Vulkan
+- The Mannequin gets a fighter's set, swim, climb, glide, slide and roll

@@ -125,20 +125,20 @@ Lua that does not compile. Before writing a `.mlevel`, `.mprefab`, `.mui`, `.mgr
   the screenshots come back as usual - no X server, no xvfb. It needs Mesa's EGL (`libegl1 libgl1-mesa-dri` on
   Debian/Ubuntu; the error says so when it is missing). `--headless` forces it where a screen is.
 
-## When the engine's tools are not there
+## On your own machine (no user's computer needed)
 
-Do not download or install Maniac Engine yourself, and do not run install scripts on your own machine. If neither the
-MCP tools nor the `ManiacEngine` program are available where you work, tell the user, and offer the ways to connect:
+If the engine is not installed where you work (a Linux sandbox, a cloud machine), install it from its public downloads
+- GitHub, which such machines can usually reach:
 
-- **On the user's PC**: the user downloads Maniac Engine from https://maniaclab.app/en/engine/, opens the Claude
-  desktop app, starts Claude Code or Cowork on their computer and says where the engine is. There, use the command line
-  (`maniac <command> ...` beside `ManiacEngine.exe`, or `ManiacEngine --cmd <command> ... --json`) or the MCP server
-  (`ManiacEngine --mcp <project folder>`).
-- Until then, you can still help without the engine: plan the game, write the Lua scripts and the level layout, and give
-  them to the user to put in their project.
+```
+curl -fsSL https://raw.githubusercontent.com/maniaccy-cloud/maniac-engine/main/install.sh | sh
+~/.local/share/ManiacEngine/ManiacEngine --cmd version --json
+```
 
-Other notes:
-- `package` only makes a game for the platform the engine runs on (a Windows game is packaged on Windows).
+Then make the game there with `--cmd` (or start `--mcp` yourself), play it headless and look at the screenshots, and
+`package` it for Linux; give the user the project folder (zipped) and the package. A Windows game is packaged on
+Windows (or by the user with their own editor from the project you give them).
+- `package` only makes a game for the platform the engine runs on.
 - A failed `play` (`ran: false`) has the reason in `errors` and `logTail`.
 
 ## Documentation
