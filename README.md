@@ -6,14 +6,14 @@ only to what a game earns above US$1,000,000 - see [EULA.txt](EULA.txt).
 
 This repository holds **the downloads only** (Releases). The source code of the engine is not public.
 
-## Download (0.94, 2026-11-29)
+## Download (0.95, 2026-11-29)
 
 | System | File | SHA-256 |
 | --- | --- | --- |
-| Windows 10 / 11 (64-bit) | [ManiacEngine-0.94-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.94/ManiacEngine-0.94-windows-x64.zip) (78 MB) | `795473477264f25c70148d9e1a1dd46946e73cbffbde894f2aa39b56ef48f1ae` |
-| Linux (x86-64) | [ManiacEngine-0.94-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.94/ManiacEngine-0.94-linux-x86_64.tar.gz) (94 MB) | `c3fd2ab3641f57534a70bab01ec7cb9b3ab1a7bdd87d6eb0ef91edbd99df0b33` |
-| macOS 13.3+ (Apple Silicon) | [ManiacEngine-0.94-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.94-macos.zip) (73 MB) | `e6217ade778127c405f5fe3a3e0be7679e7585011a50157804f90dbd914fdcf1` |
-| Maniac OS (.mapp, signed) | [ManiacEngine-0.94.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.94/ManiacEngine-0.94.mapp) (93 MB) | `8eba1e4b23206755715f25da5106516e5a2989e85ddcad82e8cc99098b494d89` |
+| Windows 10 / 11 (64-bit) | [ManiacEngine-0.95-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.95/ManiacEngine-0.95-windows-x64.zip) (79 MB) | `98bbabcea8500315f5b30ce6df6d675137e30ee5bd2016dc3806c7705e0411c6` |
+| Linux (x86-64) | [ManiacEngine-0.95-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.95/ManiacEngine-0.95-linux-x86_64.tar.gz) (96 MB) | `0987ec7802dbff4eac786c6f40e0ece4ca3dda2a0d264620d7bd3e4c95c5ea01` |
+| macOS 13.3+ (Apple Silicon) | [ManiacEngine-0.95-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.95-macos.zip) (74 MB) | `f0a59ee5e48978e01f53bc16d62e0e8bc78093b7ef84fe5c89f15766794d5bf2` |
+| Maniac OS (.mapp, signed) | [ManiacEngine-0.95.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.95/ManiacEngine-0.95.mapp) (95 MB) | `d4605a57be7c94f11ba20326f65a63a8f8b6c2860d834f9644facc8cdbb0054d` |
 
 Unpack it anywhere and open `ManiacEngine` (`Maniac Engine.app` on a Mac: the first time, right-click > Open, as it is
 not signed by Apple). On Maniac OS, Maniac Engine is in the Maniac Store. The editor updates itself
@@ -26,9 +26,9 @@ machine, without the user's computer. See [AI.md](AI.md) - the steps, and the sk
 
 ## What is new
 
-- Hardware ray tracing on Vulkan and DirectX 12 for Maniac RT (ray queries, DXR 1.1)
-- ML Deformer: a skinned mesh learns from its own clips the shape dual-quaternion skinning keeps, on every renderer
-- Niagara simulation stages: flocks and piles over a neighbour grid
-- Low and Medium get the sun's shadows; the shade at Low is no longer deep blue; sunset sea, moonlit night, clean clouds at Low
-- Fixes from four test games: characters turned by scripts keep walking, scripts see simulated keys and the pad, bots hold fire during the drop, no crash closing a crowd on Vulkan
-- The Mannequin gets a fighter's set, swim, climb, glide, slide and roll
+- Character Movement: prone, lean, gravity per character, air control, fall damage; bots stop at cliffs
+- Weapons: body and leg damage, empty and round-by-round reloads, spread by stance, scope sway, grenades and an explosion effect, first-person view models
+- UI: combo box, widget switcher, wrap and scale boxes, spin box, rich text, tool tips, nested widgets; buttons with a gamepad
+- Lua tweens, 3D world-to-screen, camera view control, 2D paths and camera shake, physical materials for steps and impacts
+- Godot .tscn scenes import as models; models can keep their own origin; oceans to the horizon; a lighter dedicated server
+- The SDK carries the online client
