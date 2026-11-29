@@ -6,14 +6,14 @@ only to what a game earns above US$1,000,000 - see [EULA.txt](EULA.txt).
 
 This repository holds **the downloads only** (Releases). The source code of the engine is not public.
 
-## Download (0.95, 2026-11-29)
+## Download (0.96, 2026-11-29)
 
 | System | File | SHA-256 |
 | --- | --- | --- |
-| Windows 10 / 11 (64-bit) | [ManiacEngine-0.95-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.95/ManiacEngine-0.95-windows-x64.zip) (79 MB) | `98bbabcea8500315f5b30ce6df6d675137e30ee5bd2016dc3806c7705e0411c6` |
-| Linux (x86-64) | [ManiacEngine-0.95-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.95/ManiacEngine-0.95-linux-x86_64.tar.gz) (96 MB) | `0987ec7802dbff4eac786c6f40e0ece4ca3dda2a0d264620d7bd3e4c95c5ea01` |
-| macOS 13.3+ (Apple Silicon) | [ManiacEngine-0.95-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.95-macos.zip) (74 MB) | `f0a59ee5e48978e01f53bc16d62e0e8bc78093b7ef84fe5c89f15766794d5bf2` |
-| Maniac OS (.mapp, signed) | [ManiacEngine-0.95.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.95/ManiacEngine-0.95.mapp) (95 MB) | `d4605a57be7c94f11ba20326f65a63a8f8b6c2860d834f9644facc8cdbb0054d` |
+| Windows 10 / 11 (64-bit) | [ManiacEngine-0.96-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.96/ManiacEngine-0.96-windows-x64.zip) (97 MB) | `46ec49b8f7f05193151e951bfa791fc1eb35725c5d61219352ea69e805825c4b` |
+| Linux (x86-64) | [ManiacEngine-0.96-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.96/ManiacEngine-0.96-linux-x86_64.tar.gz) (112 MB) | `d0e92f9bcf810dd8d407487bca13ea67b2ddd070c155236699268987199a497f` |
+| macOS 13.3+ (Apple Silicon) | [ManiacEngine-0.96-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.96-macos.zip) (75 MB) | `419f5c587a1636e5e54c13df0da3c047bbd11075ee9a755d739b8961c8838dcc` |
+| Maniac OS (.mapp, signed) | [ManiacEngine-0.96.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.96/ManiacEngine-0.96.mapp) (111 MB) | `5108e2e75bdc359abce23f9fff093b59a0719e2ca516f54265b05e31ab2bb7b3` |
 
 Unpack it anywhere and open `ManiacEngine` (`Maniac Engine.app` on a Mac: the first time, right-click > Open, as it is
 not signed by Apple). On Maniac OS, Maniac Engine is in the Maniac Store. The editor updates itself
@@ -26,9 +26,15 @@ machine, without the user's computer. See [AI.md](AI.md) - the steps, and the sk
 
 ## What is new
 
-- Character Movement: prone, lean, gravity per character, air control, fall damage; bots stop at cliffs
-- Weapons: body and leg damage, empty and round-by-round reloads, spread by stance, scope sway, grenades and an explosion effect, first-person view models
-- UI: combo box, widget switcher, wrap and scale boxes, spin box, rich text, tool tips, nested widgets; buttons with a gamepad
-- Lua tweens, 3D world-to-screen, camera view control, 2D paths and camera shake, physical materials for steps and impacts
-- Godot .tscn scenes import as models; models can keep their own origin; oceans to the horizon; a lighter dedicated server
-- The SDK carries the online client
+- Lua modules work in packaged games (cooked .luac), load() for Lua text
+- Lua sees the command line and environment: Engine.args, Engine.arg, Engine.env
+- Online from Lua: Http requests, Engine.open_url, Maniac ID sign-in for store purchases
+- Every developer can sell his game's coins or gems through the Maniac Store (Shop in Lua), paid to his Stripe account
+- Fall damage with an exponent or a curve of points; per-round reloads time their first round
+- Windows games package from Linux and Linux games from Windows
+- Store purchases from a game: ManiacID.buy, owns and purchases
+- Player options from Lua: field of view, look sensitivity, frame-rate limit
+- UI.text_field: typing over the game and its menus
+- Weapons given with rounds and magazines: give_weapon, give_magazines, set_ammo
+- C++ games can open web pages (Platform::openWithSystem in the engine library)
+- A game's own Linux program runs on older Linux too (glibc 2.35+), like the engine's
