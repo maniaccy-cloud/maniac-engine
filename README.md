@@ -12,6 +12,7 @@ This repository holds **the downloads only** (Releases). The source code of the 
 | --- | --- | --- |
 | Windows 10 / 11 (64-bit) | [ManiacEngine-0.98-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.98/ManiacEngine-0.98-windows-x64.zip) (105 MB) | `7efa52d8f02a1e31cd9a52f4157cb8b42db2782e3dc05aa7aefb7cd84ef9ebad` |
 | Linux (x86-64) | [ManiacEngine-0.98-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.98/ManiacEngine-0.98-linux-x86_64.tar.gz) (121 MB) | `d55b9e361988b2529d2cbfe147cbcce22c49d5a9340dc3ad3cb052af27004de2` |
+| macOS 13.3+ (Apple Silicon) | [ManiacEngine-0.98-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.98-macos.zip) (83 MB) | `63ea1a0a2173168f5fc12d0200537a26b24910474e2958d9c22c99684262cbad` |
 | Maniac OS (.mapp, signed) | [ManiacEngine-0.98.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.98/ManiacEngine-0.98.mapp) (119 MB) | `21ed128d3672d789ee74a76ebd2c398e65eaa5e34109a7e5e3e63962db15b061` |
 
 Unpack it anywhere and open `ManiacEngine` (`Maniac Engine.app` on a Mac: the first time, right-click > Open, as it is

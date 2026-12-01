@@ -19,6 +19,12 @@
    "size": 119344725,
    "sha256": "21ed128d3672d789ee74a76ebd2c398e65eaa5e34109a7e5e3e63962db15b061",
    "exe": "ManiacEngine.mapp"
+  },
+  "macos": {
+   "url": "https://store.maniaclab.app/apps/ManiacEngine-0.98-macos.zip",
+   "size": 82928260,
+   "sha256": "63ea1a0a2173168f5fc12d0200537a26b24910474e2958d9c22c99684262cbad",
+   "exe": "Maniac Engine.app"
   }
  }
 }
