@@ -1,8 +1,9 @@
-- Vulkan / DX12: probe GI, far shadows and Sun Scattering like OpenGL
-- glTF / GLB LODs from the mesh extras
-- Fixed a crash with some model animations
-- OpenGL stays the default; Vulkan / DX12 can be slower in big games
+- New: Web export (HTML5 / WebGL 2) - Package Project → Web plays your game in the browser
+- UI.button invisible mode and gamepad focus; UI.image UV for minimaps
+- Building: start health per material, 2×2 edits for floors, stairs and roofs; a skin's own tool model
+- GLB files with common exporter mistakes load; on_interact gets the player; smoother local player
+- New intro: the M on black, fading in and out
 
-macos: [ManiacEngine-0.98-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.98-macos.zip), SHA-256 `63ea1a0a2173168f5fc12d0200537a26b24910474e2958d9c22c99684262cbad`.
+macos: [ManiacEngine-0.98-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.98-macos.zip), SHA-256 `f263f88f5733a4795bdcd112d5aca3eb0ac2d12275d29d3b93177fdf3937d51a`.
 
 The downloads only; the source code is not public. EULA.txt applies.
