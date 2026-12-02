@@ -22,7 +22,7 @@ jobs:
           V=$(jq -r .version latest.json)
           PREFIX="https://github.com/${GITHUB_REPOSITORY}/releases/download/v$V/"
           mkdir -p dl
-          jq -r '.builds[] | [.url, (.size|tostring), .sha256] | @tsv' latest.json | while IFS="$(printf '\t')" read -r url size sha; do
+          jq -r '(.installers // {})[], .builds[] | [.url, (.size|tostring), .sha256] | @tsv' latest.json | while IFS="$(printf '\t')" read -r url size sha; do
             case "$url" in "$PREFIX"*) ;; *) echo "not on the release: $url"; continue ;; esac
             name=${url#"$PREFIX"}
             curl -fL --retry 5 --retry-delay 10 --connect-timeout 30 -o "dl/$name" "https://store.maniaclab.app/apps/$name"
