@@ -4,6 +4,6 @@
 - GLB files with common exporter mistakes load; on_interact gets the player; smoother local player
 - New intro: the M on black, fading in and out
 
-macos: [ManiacEngine-0.98-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.98-macos.zip), SHA-256 `f263f88f5733a4795bdcd112d5aca3eb0ac2d12275d29d3b93177fdf3937d51a`.
+macos: [ManiacEngine-0.99-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.99-macos.zip), SHA-256 `26787a23e5a44e5278972ae9fa39d52d92054211904ee83575c751d986b0685b`.
 
 The downloads only; the source code is not public. EULA.txt applies.

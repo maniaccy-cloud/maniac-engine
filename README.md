@@ -12,7 +12,7 @@ This repository holds **the downloads only** (Releases). The source code of the 
 | --- | --- | --- |
 | Windows 10 / 11 (64-bit) | [ManiacEngine-0.99-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.99/ManiacEngine-0.99-windows-x64.zip) (113 MB) | `f1eb1f8e8d7d6375ba899829a1cdadb24a3a78fdf9417b97f06175bc77229b8d` |
 | Linux (x86-64) | [ManiacEngine-0.99-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.99/ManiacEngine-0.99-linux-x86_64.tar.gz) (129 MB) | `e994207dd62d0898eabf5c4959207ba19d099f0fb078427a5220721f458cca4a` |
-| macOS 13.3+ (Apple Silicon) | [ManiacEngine-0.98-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.98-macos.zip) (83 MB) | `f263f88f5733a4795bdcd112d5aca3eb0ac2d12275d29d3b93177fdf3937d51a` |
+| macOS 13.3+ (Apple Silicon) | [ManiacEngine-0.99-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-0.99-macos.zip) (83 MB) | `26787a23e5a44e5278972ae9fa39d52d92054211904ee83575c751d986b0685b` |
 | Maniac OS (.mapp, signed) | [ManiacEngine-0.99.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v0.99/ManiacEngine-0.99.mapp) (127 MB) | `7e3a43de329ff2c5b2774a4ffd61723ee6fdb007c876965947e5876bcaa2a105` |
 
 Unpack it anywhere and open `ManiacEngine` (`Maniac Engine.app` on a Mac: the first time, right-click > Open, as it is
