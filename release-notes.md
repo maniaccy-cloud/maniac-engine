@@ -1,11 +1,12 @@
-- 144 Hz+ screens: everything attached to the player is drawn with the body; actor:drawn_transform(); socket "root"; Input.simulate moves the camera (MouseX, PadRightX); no Aim on a carrier
-- glTF KHR_materials_unlit (VRoid / VRM characters) drawn Unlit; Mesh Grass: grass on a mesh's up-facing faces
-- Project Settings > Max FPS and t.MaxFPS; Engine.set_engine_indicators(false) and Engine.engine_prompt() for the game's own HUD
-- set_instance_transform / instance_transform: one copy sent alone (trees that shake when hit no longer resend the batch); pooled items stop at their stack size
-- Mass.nearest_agent / remove_agent; actor:heading() and steering_toward(); a warning when a script field hides an actor method; hidden static meshes keep their collision; set_component(collision=false) takes the collider away at once
+- Character Creator: brows and lashes are meshes of real hairs (Mindfront's CC0 sets from MakeHuman: 14 brows, 5 lashes), bound to the skin so they follow every face and blink; new Brow Style / Lash Style; the skins' eyelids are no longer orange
+- Vehicles and every simulated body are drawn between their last two physics steps above 60 Hz, with their wheels, driver, passengers and the seated player's camera: no shaking at 144 Hz
+- Socket "root" is always the actor (VRoid models no longer turned 90 degrees); instance_transform returns the angles it was given; Input.simulate("MouseX") turns the camera on balloons and carriers too
+- Every Lua function that takes a position takes x, y, z or a table {x, y, z} / {x=, y=, z=}; Data Validation reads names like "Lap%02d.wav" as a pattern (files that fit are used and packaged), not as a missing file
+- glTF errors say what is wrong (a node with two parents, a loop, an index out of range); a per-instance tint with alpha 0 reads as opaque
+- Headless screenshots wait 16 frames so far LODs are loaded; DX12 asked for on Linux falls back to OpenGL quietly
 
-macos: [ManiacEngine-1.0.1-macos.dmg](https://store.maniaclab.app/apps/ManiacEngine-1.0.1-macos.dmg), SHA-256 `92db7366dd3c53d0ca3a34ef2c7e34e5d55a3713a254ea7b9d20ca4afe55f266`.
+macos: [ManiacEngine-1.0.2-macos.dmg](https://store.maniaclab.app/apps/ManiacEngine-1.0.2-macos.dmg), SHA-256 `cbe47b2a2fcf6cf01ff406c4816094c560758229ca7ef5e2e2a236d12308c088`.
 
-macos: [ManiacEngine-1.0.1-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-1.0.1-macos.zip), SHA-256 `b2a96850278192e1742b582539006aa2e62b230ff45f76d1f8cd0f0fbd9c85ff`.
+macos: [ManiacEngine-1.0.2-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-1.0.2-macos.zip), SHA-256 `ac428055074cbe2e86b770236c160caa25354e7c8834ab6950ae84bf990db2ff`.
 
 The downloads only; the source code is not public. EULA.txt applies.
