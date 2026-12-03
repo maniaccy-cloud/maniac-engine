@@ -1,8 +1,9 @@
-- Updates go in even when another Maniac Engine runs from the same folder (an AI assistant's MCP server, a --cmd): it used to restart as the old version without a word; a failure is now shown at the next start, and the update window opens at once
-- In the rain, walls are glossy but no longer mirrors, and a light's highlight on detail smaller than a pixel is spread (specular anti-aliasing): no more green/pink dots and dashes of neon lights on facades and palms
+- The navigation grid is kept on disk and read back when the world is the same (Solwake: 16 s at every start, now milliseconds); no false hang report while it is built
+- glTF clearcoat is folded into the material's gloss (it came out matte)
+- A static mesh that changes nearly every frame no longer makes the GI probes recapture round it; MANIAC_PROFILE=1 logs the probes captured/relit, MANIAC_GI_DEBUG=1 what waits and what changed
 
-macos: [ManiacEngine-1.0.4-macos.dmg](https://store.maniaclab.app/apps/ManiacEngine-1.0.4-macos.dmg), SHA-256 `629cf50dafa943d061c1406a6869d396fc95c62fabd820a769ed96382fcd1290`.
+macos: [ManiacEngine-1.0.5-macos.dmg](https://store.maniaclab.app/apps/ManiacEngine-1.0.5-macos.dmg), SHA-256 `60fae7414101f7d07ba7caf086b45a5e520bec4e144d4975b13aac36617a7355`.
 
-macos: [ManiacEngine-1.0.4-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-1.0.4-macos.zip), SHA-256 `91ef9acbbd3718123521b98e8e63555526ad8cd126a88079998a543ed4c30212`.
+macos: [ManiacEngine-1.0.5-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-1.0.5-macos.zip), SHA-256 `00def91c4d50096807c9f1708d7eff32559e825d4ae6a008a0610f14b38d3afa`.
 
 The downloads only; the source code is not public. EULA.txt applies.

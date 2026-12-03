@@ -6,17 +6,17 @@ only to what a game earns above US$1,000,000 - see [EULA.txt](EULA.txt).
 
 This repository holds **the downloads only** (Releases). The source code of the engine is not public.
 
-## Download (1.0.4, 2026-12-03)
+## Download (1.0.5, 2026-12-04)
 
 | System | File | SHA-256 |
 | --- | --- | --- |
-| Windows 10 / 11 (64-bit) - installer | [ManiacEngine-1.0.4-windows-setup.exe](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.4/ManiacEngine-1.0.4-windows-setup.exe) (72 MB) | `92393671cbf8118b5b40f7544ebc1993cc804054d0e48fd8cab6fa80d33ddb83` |
-| macOS 13.3+ (Apple Silicon) - installer | [ManiacEngine-1.0.4-macos.dmg](https://store.maniaclab.app/apps/ManiacEngine-1.0.4-macos.dmg) (100 MB) | `629cf50dafa943d061c1406a6869d396fc95c62fabd820a769ed96382fcd1290` |
-| Ubuntu / Debian (x86-64) - .deb | [ManiacEngine-1.0.4-amd64.deb](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.4/ManiacEngine-1.0.4-amd64.deb) (89 MB) | `f8e8d0f9d1f9ab257f8a788b588fe070bea6d8e0475d317b0d1afe1e5bd9c3e0` |
-| Windows 10 / 11 (64-bit) - portable | [ManiacEngine-1.0.4-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.4/ManiacEngine-1.0.4-windows-x64.zip) (118 MB) | `c466ddff054b9290f057118fe28dbebf154b427ef7c2d7b615bf42430f6764dc` |
-| Linux (x86-64) - portable | [ManiacEngine-1.0.4-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.4/ManiacEngine-1.0.4-linux-x86_64.tar.gz) (134 MB) | `879cee59eee986af52bce89adc5e5a405718b1ffc32e859180db84ecb2964664` |
-| macOS 13.3+ (Apple Silicon) - portable | [ManiacEngine-1.0.4-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-1.0.4-macos.zip) (87 MB) | `91ef9acbbd3718123521b98e8e63555526ad8cd126a88079998a543ed4c30212` |
-| Maniac OS (.mapp, signed) | [ManiacEngine-1.0.4.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.4/ManiacEngine-1.0.4.mapp) (132 MB) | `76b068a99c985cbf5908f120cad8f44ba5d8f299f9332e64cc09cedc6cda55ba` |
+| Windows 10 / 11 (64-bit) - installer | [ManiacEngine-1.0.5-windows-setup.exe](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.5/ManiacEngine-1.0.5-windows-setup.exe) (72 MB) | `89aabbef0190e934f2e634c516419e500d6da486f1e769c47c15990ad1f77b95` |
+| macOS 13.3+ (Apple Silicon) - installer | [ManiacEngine-1.0.5-macos.dmg](https://store.maniaclab.app/apps/ManiacEngine-1.0.5-macos.dmg) (103 MB) | `60fae7414101f7d07ba7caf086b45a5e520bec4e144d4975b13aac36617a7355` |
+| Ubuntu / Debian (x86-64) - .deb | [ManiacEngine-1.0.5-amd64.deb](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.5/ManiacEngine-1.0.5-amd64.deb) (89 MB) | `defedbea6564991979471be391266358295a208536a6ee4018d150fbc415f3ec` |
+| Windows 10 / 11 (64-bit) - portable | [ManiacEngine-1.0.5-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.5/ManiacEngine-1.0.5-windows-x64.zip) (118 MB) | `6904a715a40be41534ba2b635ef5ef9c02bf97fc0021c1442cd9411e6d177ec7` |
+| Linux (x86-64) - portable | [ManiacEngine-1.0.5-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.5/ManiacEngine-1.0.5-linux-x86_64.tar.gz) (134 MB) | `252e360aa4f51a83a7f231c7a3710086791a274782ad337cf8b2f98e1ec01264` |
+| macOS 13.3+ (Apple Silicon) - portable | [ManiacEngine-1.0.5-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-1.0.5-macos.zip) (87 MB) | `00def91c4d50096807c9f1708d7eff32559e825d4ae6a008a0610f14b38d3afa` |
+| Maniac OS (.mapp, signed) | [ManiacEngine-1.0.5.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.5/ManiacEngine-1.0.5.mapp) (132 MB) | `7b98d81404ae2dea5d58dd772cb09dc57c0d463d0b07199ebdc8676ca9f927a9` |
 
 Install it: `Setup.exe` on Windows, the `.dmg` on a Mac (drag Maniac Engine to Applications; the first time, right-click >
 Open, as it is not signed by Apple), the `.deb` on Ubuntu / Debian (`sudo apt install ./ManiacEngine-<version>-amd64.deb`).
@@ -31,5 +31,6 @@ machine, without the user's computer. See [AI.md](AI.md) - the steps, and the sk
 
 ## What is new
 
-- Updates go in even when another Maniac Engine runs from the same folder (an AI assistant's MCP server, a --cmd): it used to restart as the old version without a word; a failure is now shown at the next start, and the update window opens at once
-- In the rain, walls are glossy but no longer mirrors, and a light's highlight on detail smaller than a pixel is spread (specular anti-aliasing): no more green/pink dots and dashes of neon lights on facades and palms
+- The navigation grid is kept on disk and read back when the world is the same (Solwake: 16 s at every start, now milliseconds); no false hang report while it is built
+- glTF clearcoat is folded into the material's gloss (it came out matte)
+- A static mesh that changes nearly every frame no longer makes the GI probes recapture round it; MANIAC_PROFILE=1 logs the probes captured/relit, MANIAC_GI_DEBUG=1 what waits and what changed
