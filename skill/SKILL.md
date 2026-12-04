@@ -124,6 +124,12 @@ Lua that does not compile. Before writing a `.mlevel`, `.mprefab`, `.mui`, `.mgr
   `level_ground` gives the ground's height at x,z. In Lua: `actor:snap_to_ground()`, `Engine.ground_height(x, z)`.
 - Bones have Unreal 5's names since 1.0.6 (`pelvis`, `spine_01`, `head`, `hand_r`, `foot_l` ...); the old names
   (`Hips`, `Head`, `RightHand`) still work. Assets made for UE5's skeleton fit the Mannequin.
+- `play` and `test` keep the game's `Save.write` in a folder of the run's own (1.0.7): a play-test never changes the
+  player's saves. `saves: "playtest"` shares one folder between play-tests, `saves: "game"` uses the real ones.
+- A chat or a name box in Lua: `UI.text_field(id, x, y, w, h, {focus = true})` takes the keyboard (1.0.8); `UI.typing()` is
+  true while the player types - stop the game's own keys then.
+- In Lua: `Engine.level_name()` / `Engine.level_path()` (the level being played), `actor:set_tint(r, g, b [, amount])`
+  for a skeletal mesh (monsters of several colours from one model; saved as `skeletalMesh.tint`).
 - `file_read` is for text; a model or a texture is read with `asset_info`. `play` of a level of another project fails:
   `project_open` that project first. When a result carries a `warning` that the engine is older than the project, say
   so to the user (the plugin starts the newest engine it finds; an old copy may be left on the Desktop).
