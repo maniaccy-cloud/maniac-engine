@@ -118,6 +118,15 @@ Lua that does not compile. Before writing a `.mlevel`, `.mprefab`, `.mui`, `.mgr
   `staticMesh`, `pointLight`, `rigidBody`, `skeletalMesh`, `castShadows`).
 - `actor_spawn` puts the actor's pivot exactly at `position`; a cube of scale 1 has its centre there (y = 0.5 stands on
   the floor). Without `position` it is placed at the origin as the editor would (a cube on the ground, a light 2.5 m up).
+- **Put things on the ground with `actor_snap`** (1.0.6), not with a height you work out: `actor_snap` puts an actor -
+  or every instance of an instanced mesh, each on its own - on the landscape under it (`mode`: `footprint` for a fence
+  or a wall on a slope, `pivot` for a tree; `auto` picks). `actor_move ... snap: true` moves then snaps;
+  `level_ground` gives the ground's height at x,z. In Lua: `actor:snap_to_ground()`, `Engine.ground_height(x, z)`.
+- Bones have Unreal 5's names since 1.0.6 (`pelvis`, `spine_01`, `head`, `hand_r`, `foot_l` ...); the old names
+  (`Hips`, `Head`, `RightHand`) still work. Assets made for UE5's skeleton fit the Mannequin.
+- `file_read` is for text; a model or a texture is read with `asset_info`. `play` of a level of another project fails:
+  `project_open` that project first. When a result carries a `warning` that the engine is older than the project, say
+  so to the user (the plugin starts the newest engine it finds; an old copy may be left on the Desktop).
 - If the user has the same level open in the editor, the editor does not see your changes until it opens the level
   again, and saving there overwrites them. Ask the user to close the level or reopen it after you change it.
 - `play`, `test` and `map_check` draw with OpenGL. On a Linux machine with no screen (no `DISPLAY`) the engine runs
