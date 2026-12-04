@@ -1,47 +1,36 @@
 {
- "version": "1.0.7",
+ "version": "1.0.12",
  "date": "2026-12-04",
  "installers": {
   "windows": {
-   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.7/ManiacEngine-1.0.7-windows-setup.exe",
-   "size": 72519782,
-   "sha256": "8dcdc0b4fc7ce572fb3c4f91cb55bbf73a47605b9f8634f50851d1b571ac43e0"
+   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.12/ManiacEngine-1.0.12-windows-setup.exe",
+   "size": 72651741,
+   "sha256": "cb3f10cf12220eaf0e36f53c4636f96adda2ca6356ebd7b8616ca3269880debd"
   },
   "linux": {
-   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.7/ManiacEngine-1.0.7-amd64.deb",
-   "size": 89170868,
-   "sha256": "9936d5063e6b50e465445d9ad786a8a195664211b44db7a8688974fecd5d162d"
-  },
-  "macos": {
-   "url": "https://store.maniaclab.app/apps/ManiacEngine-1.0.7-macos.dmg",
-   "size": 101474022,
-   "sha256": "445fc3d231276d947bdaecd9d891b8c197207000ca2d2af5e12cde10826afcbf"
+   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.12/ManiacEngine-1.0.12-amd64.deb",
+   "size": 89272796,
+   "sha256": "707ab472504f5600af01242d6b6461da2c586ae8eaf6074d563f070444debb25"
   }
  },
  "builds": {
   "windows": {
-   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.7/ManiacEngine-1.0.7-windows-x64.zip",
-   "size": 118327712,
-   "sha256": "5b3fcb9c894fc199e38a3afb86fc9c8dfdc8444bfa645aa8c952cac62f322070",
+   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.12/ManiacEngine-1.0.12-windows-x64.zip",
+   "size": 118515595,
+   "sha256": "352559f1df362c7faacfdba2bfbfe5fd19d2ba59985a05e8c86f078cb8bb4955",
    "exe": "ManiacEngine.exe"
   },
   "linux": {
-   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.7/ManiacEngine-1.0.7-linux-x86_64.tar.gz",
-   "size": 134404216,
-   "sha256": "2891b5a59e941686154741e4851f15d1cf355a9849db3bd12e6b738c87aa3aac",
+   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.12/ManiacEngine-1.0.12-linux-x86_64.tar.gz",
+   "size": 134616826,
+   "sha256": "2e8734dbf0422ef12ae53bff7320ad171c291f07c655199b369abbc6f24cb805",
    "exe": "ManiacEngine"
   },
   "maniacos": {
-   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.7/ManiacEngine-1.0.7.mapp",
-   "size": 131928796,
-   "sha256": "b0e36121bc4788659608fb2f529bb310fc68f4435ff8269593f23194e642a6e6",
+   "url": "https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.12/ManiacEngine-1.0.12.mapp",
+   "size": 132114734,
+   "sha256": "a666c8e75ae87ad7be5fa3a8dee49f00fdc74f8c304fa8ca9a0e319f9d54ce3d",
    "exe": "ManiacEngine.mapp"
-  },
-  "macos": {
-   "url": "https://store.maniaclab.app/apps/ManiacEngine-1.0.7-macos.zip",
-   "size": 87539506,
-   "sha256": "cac28823b675133c1c707cede7a0490d12801d05226aa851f74f704dacc47fc6",
-   "exe": "Maniac Engine.app"
   }
  }
 }
