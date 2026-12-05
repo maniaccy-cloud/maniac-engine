@@ -6,17 +6,17 @@ only to what a game earns above US$1,000,000 - see [EULA.txt](EULA.txt).
 
 This repository holds **the downloads only** (Releases). The source code of the engine is not public.
 
-## Download (1.0.12, 2026-12-04)
+## Download (1.0.13, 2026-12-05)
 
 | System | File | SHA-256 |
 | --- | --- | --- |
-| Windows 10 / 11 (64-bit) - installer | [ManiacEngine-1.0.12-windows-setup.exe](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.12/ManiacEngine-1.0.12-windows-setup.exe) (73 MB) | `cb3f10cf12220eaf0e36f53c4636f96adda2ca6356ebd7b8616ca3269880debd` |
-| macOS 13.3+ (Apple Silicon) - installer | [ManiacEngine-1.0.12-macos.dmg](https://store.maniaclab.app/apps/ManiacEngine-1.0.12-macos.dmg) (102 MB) | `073d8b1d6c95f6e6b850800c119861183f2a17e730a664c7fa11748462254dae` |
-| Ubuntu / Debian (x86-64) - .deb | [ManiacEngine-1.0.12-amd64.deb](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.12/ManiacEngine-1.0.12-amd64.deb) (89 MB) | `707ab472504f5600af01242d6b6461da2c586ae8eaf6074d563f070444debb25` |
-| Windows 10 / 11 (64-bit) - portable | [ManiacEngine-1.0.12-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.12/ManiacEngine-1.0.12-windows-x64.zip) (119 MB) | `352559f1df362c7faacfdba2bfbfe5fd19d2ba59985a05e8c86f078cb8bb4955` |
-| Linux (x86-64) - portable | [ManiacEngine-1.0.12-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.12/ManiacEngine-1.0.12-linux-x86_64.tar.gz) (135 MB) | `2e8734dbf0422ef12ae53bff7320ad171c291f07c655199b369abbc6f24cb805` |
-| macOS 13.3+ (Apple Silicon) - portable | [ManiacEngine-1.0.12-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-1.0.12-macos.zip) (88 MB) | `e718d7bc27087432e4fbc15276c24d91db3f4b5af69d2a075b88fd284bf1517f` |
-| Maniac OS (.mapp, signed) | [ManiacEngine-1.0.12.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.12/ManiacEngine-1.0.12.mapp) (132 MB) | `a666c8e75ae87ad7be5fa3a8dee49f00fdc74f8c304fa8ca9a0e319f9d54ce3d` |
+| Windows 10 / 11 (64-bit) - installer | [ManiacEngine-1.0.13-windows-setup.exe](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.13/ManiacEngine-1.0.13-windows-setup.exe) (73 MB) | `5600973c5f640514bc609761db018052d352bd5dd6879675faa99fd91586c549` |
+| macOS 13.3+ (Apple Silicon) - installer | [ManiacEngine-1.0.13-macos.dmg](https://store.maniaclab.app/apps/ManiacEngine-1.0.13-macos.dmg) (103 MB) | `86901170becfcaded76bd62a6242052649cd2e85f3e4ae6e3362f7f3991827ea` |
+| Ubuntu / Debian (x86-64) - .deb | [ManiacEngine-1.0.13-amd64.deb](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.13/ManiacEngine-1.0.13-amd64.deb) (89 MB) | `9ae1fd595a3c37f3f95a48fef66717e09175e105a6624c9774e61f4c77a4d751` |
+| Windows 10 / 11 (64-bit) - portable | [ManiacEngine-1.0.13-windows-x64.zip](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.13/ManiacEngine-1.0.13-windows-x64.zip) (119 MB) | `642a319544fbf2957e08565772a8cdabd8795e9769f6dbbce37f71f4340da058` |
+| Linux (x86-64) - portable | [ManiacEngine-1.0.13-linux-x86_64.tar.gz](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.13/ManiacEngine-1.0.13-linux-x86_64.tar.gz) (135 MB) | `f1880f5d82711df9deeb72e4db7770644ba0e2646c3535081f2109329941d3a5` |
+| macOS 13.3+ (Apple Silicon) - portable | [ManiacEngine-1.0.13-macos.zip](https://store.maniaclab.app/apps/ManiacEngine-1.0.13-macos.zip) (88 MB) | `1647611e5f4a1d702ef4b5fcd4d12d6b5ae1a2b1a24b9c0e1b86c05acf294ed8` |
+| Maniac OS (.mapp, signed) | [ManiacEngine-1.0.13.mapp](https://github.com/maniaccy-cloud/maniac-engine/releases/download/v1.0.13/ManiacEngine-1.0.13.mapp) (132 MB) | `d1852fa533ce0a74925c9286b30acc9aee43cc246d2ec6743d89b7ab486f4058` |
 
 Install it: `Setup.exe` on Windows, the `.dmg` on a Mac (drag Maniac Engine to Applications; the first time, right-click >
 Open, as it is not signed by Apple), the `.deb` on Ubuntu / Debian (`sudo apt install ./ManiacEngine-<version>-amd64.deb`).
@@ -31,8 +31,5 @@ machine, without the user's computer. See [AI.md](AI.md) - the steps, and the sk
 
 ## What is new
 
-- Rain saved as "rain" draws rain again (it drew blue-purple Magic dots); Rain.mfx no longer lights an orange light of its own
-- A rolled camera picks where the picture shows; Engine.world_to_screen is false before the near plane, past the far one and behind an orthographic camera
-- The Fog preset keeps its density under the stylised day; restart_particles() also empties the graphics card's particles; set_particles() with no argument plays
-- Save.delete is true only when the slot is really gone; consumables come out of the slot in hand; on_equipped gives the 1-based slot; slot 0 and a count of 0 are refused
-- Each wheel step is a press; Input.last_device() follows the newest press; actor:move_to walks the player's pawn; Lua has os.time, os.clock and os.date
+- Navigation Bounds (Unreal's Nav Mesh Bounds Volume): the navigation grid is made only inside its box, with its own Cell Size - a big map's grid no longer samples the whole level at Play
+- The player's actor:move_to returns true when he walks there (in a level without a navigation grid it said false while he walked)
